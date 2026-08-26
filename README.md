@@ -1,60 +1,89 @@
-## Hi there 👋
+# Hey there, I'm Mahmoud Samir 👋
 
-# Hey there, I'm [Mahmoud samir](https://yousefdergham.vercel.app/) 👋
-
-**Full-stack Web Developer · CS Student · Coffee Lover ☕**
-
-💼 **Current:** Full Stack Engineer at [Quran.Foundation](https://quran.foundation)
+**Python Developer · Programming Student · Lifelong Learner 🚀**
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yousefdergham&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=ma7moudsamir8-ux&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ## 🚀 About Me
 
 <img align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" width="200" alt="Coding GIF"/>
 
-I am a Software Engineer skilled in React, Next.js, WordPress, PHP, and more. <br/>
-I have worked on projects that served thousands of users, built scalable applications, and continuously strive to improve my skills and contribute to impactful teams.
+I'm a passionate programming student and aspiring **Python Developer**.
 
+🌱 Currently learning and improving my skills in:
 
+- 🐍 Python
+- 🌐 HTML & CSS
+- ⚡ JavaScript
+- 🗄️ SQL
+- 🔧 Git & GitHub
 
+🎯 My goal is to continuously develop my programming skills, build useful projects, and grow into a professional **Software Developer**.
+
+💡 I believe that consistency, practice, and building real projects are the keys to becoming a better developer.
 
 <br clear="right"/>
 
 ## 🔧 My Tech Stack
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
-![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?logo=wordpress&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousefdergham&layout=compact&theme=dark" alt="Top Languages"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ma7moudsamir8-ux&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ma7moudsamir8-ux&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
+
 </div>
 
-## 🎯 LeetCode Heatmap
+## 🔥 GitHub Streak
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/yousefmohameddergham?theme=catppuccinMocha&font=Varta&ext=heatmap" alt="LeetCode Stats"/>
+
+<img src="https://streak-stats.demolab.com?user=ma7moudsamir8-ux&theme=dark&hide_border=true" alt="GitHub Streak"/>
+
 </div>
 
+## 🎯 Current Goals
 
-## 🔗 Connect with Me
+- 🐍 Improve my Python skills
+- 📚 Learn Data Structures & Algorithms
+- 🌐 Build Web Development projects
+- 🗄️ Improve my SQL and Database knowledge
+- 🔧 Master Git & GitHub
+- 💼 Build a strong portfolio
+- 🚀 Become a professional Software Developer
+
+## 🤝 Connect With Me
 
 <div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yousefdergham.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yousefdergham)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YousefMohamed01)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/yousefdergham)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-samir-ba2139214)
+
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mahmoud)
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/181YoPKHiE/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 "Keep learning, keep building, and never stop improving."
+
+⭐ Feel free to explore my repositories and connect with me!
 
 </div>
